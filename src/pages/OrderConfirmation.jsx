@@ -12,10 +12,10 @@ export default function OrderConfirmation() {
     <main className="min-h-screen bg-light py-12">
       <div className="max-w-2xl mx-auto px-4">
         <div className="bg-white rounded-lg shadow-lg p-8 text-center">
-          <div className="text-6xl mb-4">✅</div>
+          <div className="text-6xl mb-4">🐵</div>
           
           <h1 className="text-4xl font-bold text-green-600 mb-4">
-            Order Confirmed!
+            Big Monkey!
           </h1>
           
           <p className="text-gray-600 text-lg mb-8">
